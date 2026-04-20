@@ -56,4 +56,4 @@ pip install --trusted-host pypi.org --trusted-host pypi.python.org --trusted-hos
 ```
 
 ---
-[⬅️ Volver al Índice](00_INDICE.md) | [➡️ Siguiente: Uso Básico](02_USO_BASICO.md)
+[⬅️ Volver al Índice](index.md) | [➡️ Siguiente: Uso Básico](02_USO_BASICO.md)

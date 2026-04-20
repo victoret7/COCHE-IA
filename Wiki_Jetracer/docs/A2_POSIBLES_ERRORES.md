@@ -30,4 +30,4 @@ sudo systemctl restart nvargus-daemon
 *Nota: Asegúrate de añadir botones "Stop" en todos tus códigos `.ipynb` para llamar a `cap.release()` y evitar que la cámara se bloquee.*
 
 ---
-[⬅️ Volver a Cuadernos](03_CUADERNOS_EXPLICADOS.md) | [➡️ Siguiente: Administración](05_ADMINISTRACION.md)
+[⬅️ Volver a Cuadernos](04_SEGUIMIENTO_Y_SENALES.md) | [➡️ Siguiente: Administración](A3_ADMINISTRACION.md)

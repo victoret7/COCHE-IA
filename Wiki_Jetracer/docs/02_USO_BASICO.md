@@ -1,6 +1,6 @@
 # 🚗 02. Uso Básico
 
-Una vez configurado y logeado [siguiendo la guía de configuración](01_CONFIGURACION_INICIAL.md), podrás operar tu Jetracer Kit.
+Una vez configurado y logeado [siguiendo la guía de configuración previa](A1_INSTALACION_PREVIA.md), podrás operar tu Jetracer Kit.
 
 ## Cómo Utilizar el Jetracer Básico (NVIDIA Racecar)
 
@@ -55,4 +55,4 @@ from inputs import get_gamepad
 *Se suele utilizar un controlador de tipo Xbox/Playstation compatible conectado por USB o Bluetooth al portátil o al Nano.*
 
 ---
-[⬅️ Volver a Configuración Inicial](01_CONFIGURACION_INICIAL.md) | [➡️ Siguiente: Cuadernos Explicados](03_CUADERNOS_EXPLICADOS.md)
+[⬅️ Volver a Configuración Inicial](A1_INSTALACION_PREVIA.md) | [➡️ Siguiente: Movimiento](02_MOVIMIENTO_BASICO.md)

@@ -1,0 +1,41 @@
+site_name: Jetracer AI Kit Wiki
+site_description: Documentación y apuntes para los módulos del Jetracer AI Kit
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/brightness-7
+        name: Cambiar a modo oscuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: deep purple
+      accent: blue
+      toggle:
+        icon: material/brightness-4
+        name: Cambiar a modo claro
+nav:
+  - Inicio: index.md
+  - "1. Uso Básico": 02_USO_BASICO.md
+  - "2. Movimiento": 02_MOVIMIENTO_BASICO.md
+  - "3. Cámara CSI": 03_CAMARA.md
+  - "4. Seguimiento y Señales": 04_SEGUIMIENTO_Y_SENALES.md
+  - "Anexo 1 - Instalación": A1_INSTALACION_PREVIA.md
+  - "Anexo 2 - Errores": A2_POSIBLES_ERRORES.md
+  - "Anexo 3 - Administración": A3_ADMINISTRACION.md
+  - "Planificación y Guía": 00_PLANIFICACION_WIKI.md
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences

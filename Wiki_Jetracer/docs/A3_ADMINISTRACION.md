@@ -59,4 +59,4 @@ print("info LiDAR:", info)
 Con esto concluimos la manualística principal del Jetracer AI Kit. ¡Feliz experimentación! 🚀
 
 ---
-[⬅️ Volver a Errores](04_POSIBLES_ERRORES.md) | [🏠 Volver al Índice Principal](00_INDICE.md)
+[⬅️ Volver a Errores](A2_POSIBLES_ERRORES.md) | [🏠 Volver al Índice Principal](index.md)
